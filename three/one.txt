@@ -1,3 +1,6 @@
 this is first file of three.
 
 add another to the folder and commit it.
+
+add another to the text and commit it.
+add another to the text again and commit it.
